@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/kritisans25/Leetcode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/kritisans25/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/kritisans25/Leetcode/tree/master/0090-subsets-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/kritisans25/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/kritisans25/Leetcode/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kritisans25/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kritisans25/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/kritisans25/Leetcode/tree/master/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/kritisans25/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/kritisans25/Leetcode/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/kritisans25/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/kritisans25/Leetcode/tree/master/0213-house-robber-ii) |
