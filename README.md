@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/kritisans25/Leetcode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/kritisans25/Leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/kritisans25/Leetcode/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/kritisans25/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/kritisans25/Leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/kritisans25/Leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/kritisans25/Leetcode/tree/master/0066-plus-one) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/kritisans25/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/kritisans25/Leetcode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/kritisans25/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kritisans25/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/kritisans25/Leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/kritisans25/Leetcode/tree/master/0283-move-zeroes) |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/kritisans25/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/kritisans25/Leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/kritisans25/Leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kritisans25/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -284,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/kritisans25/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kritisans25/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Design
 |  |
@@ -315,4 +319,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/kritisans25/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/kritisans25/Leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
