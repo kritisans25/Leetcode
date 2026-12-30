@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kritisans25/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/kritisans25/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/kritisans25/Leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kritisans25/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kritisans25/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/kritisans25/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kritisans25/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/kritisans25/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/kritisans25/Leetcode/tree/master/0344-reverse-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/kritisans25/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kritisans25/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kritisans25/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/kritisans25/Leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/kritisans25/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0229-majority-element-ii](https://github.com/kritisans25/Leetcode/tree/master/0229-majority-element-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kritisans25/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kritisans25/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/kritisans25/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/kritisans25/Leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kritisans25/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -278,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/kritisans25/Leetcode/tree/master/0645-set-mismatch) |
 | [0740-delete-and-earn](https://github.com/kritisans25/Leetcode/tree/master/0740-delete-and-earn) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kritisans25/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kritisans25/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/kritisans25/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kritisans25/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kritisans25/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
