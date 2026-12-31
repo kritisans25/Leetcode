@@ -366,4 +366,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/kritisans25/Leetcode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/kritisans25/Leetcode/tree/master/0518-coin-change-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/kritisans25/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
